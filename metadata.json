@@ -1,0 +1,6 @@
+{
+  "name": "Hoạt động của Nguyễn Ái Quốc và Sự thành lập Đảng Cộng sản Việt Nam",
+  "description": "Website sơ đồ tư duy lịch sử tương tác về hành trình tìm đường cứu nước của Nguyễn Ái Quốc và sự thành lập Đảng Cộng sản Việt Nam (1911–1930).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
